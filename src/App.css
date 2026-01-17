@@ -1,0 +1,142 @@
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(210deg, #cce0ff, #e6f0ff); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box {
+  width: 750px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 1.5em;
+}
+.box form {
+  width: 100%;
+  height: 100%;
+}
+.box .id-card {
+  width: 100%;
+  height: 100%;
+}
+
+.box form h2,
+.box .id-card h2 {
+  margin-bottom: 25px;
+  font-size: 25px;
+  font-weight: 700;
+  text-align: center;
+
+}
+
+.box form .input-field {
+  margin-bottom: 15px;
+  width: 100%;
+}
+.box form .input-field label {
+  font-size: 14px;
+  font-weight: 510;
+  color: black;
+}
+.box form .input-field input,
+.box form .input-field select {
+  width: 100%;
+  margin-top: 5px;
+  border: 2px solid #3498db; 
+  border-radius: 5px;
+  padding: 9px;
+  outline: none;
+  transition: all ease-in 0.25s;
+}
+.box form .input-field:focus-within label {
+  color: #1e90ff; 
+}
+.box form .input-field:focus-within input,
+.box form .input-field:focus-within select {
+  border: 2px solid #1e90ff;
+  background: rgba(30, 144, 255, 0.1); 
+  font-weight: 510;
+}
+.box form button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(210deg, #1e90ff, #3498db, #5dade2);
+  color: white;
+  font-weight: 720;
+  cursor: pointer;
+  border-radius: 5px;
+  outline: none;
+  border: none;
+}
+.box form button:hover {
+  opacity: 0.9;
+  background: linear-gradient(210deg, #5dade2, #3498db, #1e90ff);
+}
+.box .id-card .id-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  gap: 1em;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+.id-card .id-box .company-title {
+  width: 100%;
+  height: 50px;
+  background: #1e90ff; 
+  display: grid;
+  place-content: center;
+  color: white;
+}
+.id-card .id-box img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 2px solid black;
+  object-fit: cover;
+}
+.id-card .id-box .data {
+  width: 100%;
+  padding: 0 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  gap: 0.8em;
+}
+.id-box .data .field {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 0.5em;
+}
+.id-box .data .field label {
+  width: 50%;
+  text-align: end;
+  font-size: 14px;
+  font-weight: 510;
+  color:black; 
+}
+.id-box .data .field p {
+  font-size: 13px;
+}
+.id-box .footer {
+  width: 100%;
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  font-weight: 520;
+  margin-bottom: 20px;
+}
